@@ -1,0 +1,26 @@
+# Training data and checkpoints (too large for git)
+data/
+checkpoints/
+sessions/
+evaluations/
+runs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
